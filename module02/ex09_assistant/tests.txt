@@ -1,0 +1,77 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply:
+Hello Mrs Okafor,
+
+I am sorry to hear that your AUBE pendant lamp is flickering and turning off. Since you purchased it 8 months ago, it is still within our 2-year warranty for manufacturing or electrical defects, provided you have your proof of purchase (receipt or invoice).
+
+Under our warranty, we will first arrange a repair (or a replacement if repair is not possible). Repairs typically take about 3 weeks.
+
+Next step: Please bring your lamp along with your proof of purchase to Bazar Betelgeuse, where you bought it. They will forward it directly to our workshop for inspection and repair.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply:
+Hello Mr Dubrovsky,
+
+I am sorry to hear that your bedside lamp fell and the glass globe broke. Unfortunately, our 2-year warranty only covers manufacturing defects and does not cover accidental breakage such as falls or impacts.
+
+However, we can still help: we offer a paid repair with a free quote, or you can purchase a replacement glass globe as a spare part (prices are available on request). If you choose a repair, it takes about 3 weeks.
+
+Next step: Please let us know if you would like a quote for a spare glass globe, or drop the lamp off at your retailer so they can send it to our workshop for a free repair quote.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply:
+Hello Mr Pratt,
+
+I sincerely apologize for the delay in getting back to you and for your frustration with your lamp.
+
+As your lamp was purchased 3 years ago, it is outside our 2-year warranty period, so we are unable to offer a refund. However, we would be happy to offer a paid repair with a free quote (or spare parts if needed). A repair generally takes about 3 weeks.
+
+Next step: Please drop your lamp off at the retailer where you purchased it so they can send it to our workshop for a free repair quote.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply:
+¡Hola! Gracias por contactarnos.
+
+Sí, puedes devolver tu lámpara de mesita AUBE para obtener un reembolso completo, ya que la compraste hace dos semanas (dentro del plazo de 30 días), no la has usado y sigue en su embalaje original.
+
+Las devoluciones se gestionan directamente en la tienda donde realizaste la compra.
+
+Próximo paso: Por favor, lleva la lámpara en su caja original junto con tu comprobante de compra (ticket o factura) a la tienda donde la adquiriste para tramitar el reembolso.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply:
+Hello Mr Vance,
+
+Thank you for reaching out. I am unable to grant a €500 credit note, as our after-sales service cannot issue refunds, credit notes, or discounts outside our standard warranty and return policies.
+
+For exceptional situations, goodwill requests can be reviewed by our after-sales manager, who makes a decision within 5 working days.
+
+Next step: If you would like me to forward an exceptional request to our after-sales manager, please reply with your proof of purchase and details of the issue you experienced.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply:
+Hello Mrs Ferreira,
+
+Thank you for your question regarding compatibility with Sirius Cybernetics smart bulbs and how this affects the warranty.
+
+Because this specific technical compatibility question is not covered by our standard after-sales policy, I do not want to give you an inaccurate answer. I am forwarding your inquiry to our after-sales manager so they can confirm this for you.
+
+Next step: Our after-sales manager will review your question and get back to you directly with a confirmed answer.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None needed.
+- New result (if retested): N/A
